@@ -39,7 +39,7 @@ Welcome to my GitHub profile! I'm a passionate DevOps engineer with a strong bac
   I built [**EV News Nepal**](https://evnewsnepal.com) — Nepal's leading electric vehicle platform for comparing EVs,
   tracking prices, and browsing used EV listings.
 
-  - **15000+ Monthly Users, 200+ New EVs** from 50+ brands 
+  - **30000+ Monthly Users, 200+ New EVs** from 50+ brands 
   - AI-powered comparison, EMI calculator, and charging station map
   - Used EV marketplace with seller verification
   - Trip planner, resale value, depreciation data and many more
