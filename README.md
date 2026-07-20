@@ -10,12 +10,15 @@ I'm the founder of a growing portfolio of Nepal-focused platforms:
 
 #### ⚡ EV News Nepal | [evnewsnepal.com](https://evnewsnepal.com)
 Nepal's leading electric vehicle platform for comparing EVs, tracking prices, and browsing used EV listings.
-- **30,000+ monthly users**, **200+ EVs** from **50+ brands**
+- **40,000+ monthly users**, **200+ EVs** from **50+ brands**
 - AI-powered comparison, EMI calculator, and charging station map
 - Used EV marketplace with seller verification, trip planner, resale & depreciation data
 - **Tech:** Next.js 15, FastAPI, MongoDB, AWS
+- **Also live abroad:** [evpricecanada.com](https://evpricecanada.com) (Canada) and [evcarsinindia.com](https://evcarsinindia.com) (India)
 
 [![EV News Nepal](https://img.shields.io/badge/EV_News_Nepal-Visit_Site-2563eb?style=for-the-badge)](https://evnewsnepal.com)
+[![EV Price Canada](https://img.shields.io/badge/EV_Price_Canada-🇨🇦-ff4d4d?style=flat-square)](https://evpricecanada.com)
+[![EV Cars India](https://img.shields.io/badge/EV_Cars_India-🇮🇳-138808?style=flat-square)](https://evcarsinindia.com)
 
 #### 💸 PaisaBachau | [paisabachau.com](https://paisabachau.com)
 Nepal's smart price-comparison platform that helps shoppers find the best deals and save money.
