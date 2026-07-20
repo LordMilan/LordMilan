@@ -2,13 +2,13 @@
 
 ## Founder & Builder | CloudOps / MLOps Engineer | AWS Certified | Automation Expert
 
-Welcome to my GitHub profile! I'm a DevOps engineer by trade and a founder at heart — I build and ship products that solve real problems for people in Nepal. Alongside my cloud and automation work, I design, build, and run several consumer platforms end-to-end (product, infra, and growth). Here you'll find some of my projects, contributions, and open-source work.
+Welcome to my GitHub profile! I'm a DevOps engineer by trade and a founder at heart. I build and ship products that solve real problems for people in Nepal. Alongside my cloud and automation work, I design, build, and run several consumer platforms end-to-end (product, infra, and growth). Here you'll find some of my projects, contributions, and open-source work.
 
 ### 🚀 What I'm Building
 
 I'm the founder of a growing portfolio of Nepal-focused platforms:
 
-#### ⚡ EV News Nepal — [evnewsnepal.com](https://evnewsnepal.com)
+#### ⚡ EV News Nepal | [evnewsnepal.com](https://evnewsnepal.com)
 Nepal's leading electric vehicle platform for comparing EVs, tracking prices, and browsing used EV listings.
 - **30,000+ monthly users**, **200+ EVs** from **50+ brands**
 - AI-powered comparison, EMI calculator, and charging station map
@@ -17,16 +17,16 @@ Nepal's leading electric vehicle platform for comparing EVs, tracking prices, an
 
 [![EV News Nepal](https://img.shields.io/badge/EV_News_Nepal-Visit_Site-2563eb?style=for-the-badge)](https://evnewsnepal.com)
 
-#### 💸 PaisaBachau — [paisabachau.com](https://paisabachau.com)
+#### 💸 PaisaBachau | [paisabachau.com](https://paisabachau.com)
 Nepal's smart price-comparison platform that helps shoppers find the best deals and save money.
 - **5,000+ users** and growing
 - Compares prices across Daraz, Hamrobazar, Jeevee, SyBazaar & more
 - Price-drop alerts, coupon codes, and a suite of free money-saving tools
-- **Free forever** — your trusted price-comparison companion
+- **Free forever**, your trusted price-comparison companion
 
 [![PaisaBachau](https://img.shields.io/badge/PaisaBachau-Compare_&_Save-16a34a?style=for-the-badge)](https://paisabachau.com)
 
-#### 📚 NoteSharu — [notesharu.com](https://notesharu.com)
+#### 📚 NoteSharu | [notesharu.com](https://notesharu.com)
 Nepal's next-gen AI study platform for university students, starting with Tribhuvan University (TU) BSc CSIT.
 - Two learning modes: "Just help me pass" for fast exam prep, and "Teach me properly" for deep, visual understanding
 - Built on a rich corpus of past papers, notes, and exam intelligence
@@ -35,7 +35,7 @@ Nepal's next-gen AI study platform for university students, starting with Tribhu
 
 [![NoteSharu](https://img.shields.io/badge/NoteSharu-Learn_Smarter-7c3aed?style=for-the-badge)](https://notesharu.com)
 
-#### 📱 GadgetSharu — [gadgetsharu.com](https://gadgetsharu.com)
+#### 📱 GadgetSharu | [gadgetsharu.com](https://gadgetsharu.com)
 Nepal's gadget hub for news, reviews, and the best prices.
 - Browse gadgets by budget and track prices in NPR
 - Find the best deals, discounts, and offers across Nepali retailers
