@@ -10,7 +10,7 @@ I work on cloud infrastructure and automation, and build products on the side, f
 
 **⚡ [EV News Nepal](https://evnewsnepal.com)**: Nepal's electric vehicle platform: compare EVs, track prices, used EV listings.
 - Peak of **50,000+ organic visits a month**, 200+ EVs from 50+ brands
-- Also live in [India](https://evcarsinindia.com)
+- Also live in [Canada](https://evpricecanada.com)
 
 **📚 [NoteSharu](https://notesharu.com)**: AI study platform for Nepali university students (TU BSc CSIT and more).
 - **300+ students**; past papers, notes and two study modes ("just help me pass" / "teach me properly")
