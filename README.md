@@ -17,8 +17,6 @@ I work on cloud infrastructure and automation, and build products on the side, f
 
 **💸 [PaisaBachau](https://paisabachau.com)**: price comparison across Nepali stores, with price-drop alerts and coupons. 5,000+ users.
 
-**📱 [GadgetSharu](https://gadgetsharu.com)**: gadget news, reviews and best prices in Nepal.
-
 ### 🔧 Stack
 [![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![Azure](https://img.shields.io/badge/Azure-2CA5E0?style=flat-square&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
